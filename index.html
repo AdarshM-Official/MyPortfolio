@@ -420,7 +420,7 @@
     </section>
 
 
-    <!-- ================= 3. SKILLS SECTION (FULL WIDTH 3-COL GRID) ================= -->
+    <!-- ================= 3. SKILLS SECTION (REDESIGNED: ICON + TEXT PILLS & TECH TILES) ================= -->
     <section id="skills" class="w-full space-y-8 scroll-mt-24 reveal">
       <div class="flex items-center gap-3">
         <h2 class="text-xs font-mono uppercase tracking-wider text-brand-600 dark:text-brand-400 font-bold">02 // Technical Skills</h2>
@@ -429,100 +429,381 @@
 
       <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2">
         <h3 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-neutral-900 dark:text-white">
-          Skills & Technical Stack
+          Technologies & Core Competencies
         </h3>
-        <span class="text-xs font-mono text-neutral-500">Categorized by Domain</span>
+        <span class="text-xs font-mono text-neutral-500">Curated Production Stack</span>
       </div>
 
       <div class="w-full grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 pt-2">
         
         <!-- Category 1: Languages -->
-        <div class="card-transition p-6 rounded-2xl border border-neutral-200/80 dark:border-neutral-800/80 bg-white/60 dark:bg-neutral-900/40 backdrop-blur-sm space-y-4">
-          <div class="flex items-center gap-2.5 text-neutral-900 dark:text-white font-bold text-sm">
-            <i data-lucide="code-2" class="w-4 h-4 text-brand-500"></i>
-            <h4>Programming Languages</h4>
-          </div>
-          <div class="flex flex-wrap gap-2">
-            <span class="px-3 py-1.5 text-xs font-mono rounded-lg bg-neutral-100 dark:bg-neutral-800 text-neutral-800 dark:text-neutral-200 border border-neutral-200/70 dark:border-neutral-700/70 font-semibold">Python</span>
-            <span class="px-3 py-1.5 text-xs font-mono rounded-lg bg-neutral-100 dark:bg-neutral-800 text-neutral-800 dark:text-neutral-200 border border-neutral-200/70 dark:border-neutral-700/70 font-semibold">JavaScript</span>
-            <span class="px-3 py-1.5 text-xs font-mono rounded-lg bg-neutral-100 dark:bg-neutral-800 text-neutral-800 dark:text-neutral-200 border border-neutral-200/70 dark:border-neutral-700/70 font-semibold">SQL</span>
-            <span class="px-3 py-1.5 text-xs font-mono rounded-lg bg-neutral-100 dark:bg-neutral-800 text-neutral-800 dark:text-neutral-200 border border-neutral-200/70 dark:border-neutral-700/70">HTML5</span>
-            <span class="px-3 py-1.5 text-xs font-mono rounded-lg bg-neutral-100 dark:bg-neutral-800 text-neutral-800 dark:text-neutral-200 border border-neutral-200/70 dark:border-neutral-700/70">CSS3</span>
+        <div class="card-transition p-6 rounded-3xl border border-neutral-200/90 dark:border-neutral-800/90 bg-white/70 dark:bg-neutral-900/50 backdrop-blur-md flex flex-col justify-between hover:border-brand-500/50 dark:hover:border-brand-500/50 transition-all duration-300 group shadow-sm hover:shadow-lg">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between border-b border-neutral-200/60 dark:border-neutral-800/60 pb-3.5">
+              <div class="flex items-center gap-2.5">
+                <div class="w-8 h-8 rounded-xl bg-brand-500/10 text-brand-600 dark:text-brand-400 flex items-center justify-center">
+                  <i data-lucide="code-2" class="w-4 h-4"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-sm text-neutral-900 dark:text-white">Programming Languages</h4>
+                  <p class="text-[11px] font-mono text-neutral-500">Core logic & scripting</p>
+                </div>
+              </div>
+              <span class="text-[10px] font-mono font-semibold px-2 py-0.5 rounded-full bg-neutral-100 dark:bg-neutral-800 text-neutral-600 dark:text-neutral-400">5 Skills</span>
+            </div>
+
+            <div class="grid grid-cols-2 gap-2">
+              <div class="flex items-center gap-2 p-2.5 rounded-xl border border-neutral-200/80 dark:border-neutral-800/80 bg-neutral-50/70 dark:bg-neutral-800/40 hover:bg-white dark:hover:bg-neutral-800 transition-colors">
+                <i data-lucide="terminal" class="w-4 h-4 text-brand-500 shrink-0"></i>
+                <div class="flex flex-col">
+                  <span class="text-xs font-semibold text-neutral-900 dark:text-white">Python</span>
+                  <span class="text-[10px] font-mono text-neutral-500">Advanced / Core</span>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-2 p-2.5 rounded-xl border border-neutral-200/80 dark:border-neutral-800/80 bg-neutral-50/70 dark:bg-neutral-800/40 hover:bg-white dark:hover:bg-neutral-800 transition-colors">
+                <i data-lucide="file-code-2" class="w-4 h-4 text-amber-500 shrink-0"></i>
+                <div class="flex flex-col">
+                  <span class="text-xs font-semibold text-neutral-900 dark:text-white">JavaScript</span>
+                  <span class="text-[10px] font-mono text-neutral-500">ES6+ / Modern</span>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-2 p-2.5 rounded-xl border border-neutral-200/80 dark:border-neutral-800/80 bg-neutral-50/70 dark:bg-neutral-800/40 hover:bg-white dark:hover:bg-neutral-800 transition-colors">
+                <i data-lucide="database" class="w-4 h-4 text-cyanAccent-500 shrink-0"></i>
+                <div class="flex flex-col">
+                  <span class="text-xs font-semibold text-neutral-900 dark:text-white">SQL</span>
+                  <span class="text-[10px] font-mono text-neutral-500">Queries & Joins</span>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-2 p-2.5 rounded-xl border border-neutral-200/80 dark:border-neutral-800/80 bg-neutral-50/70 dark:bg-neutral-800/40 hover:bg-white dark:hover:bg-neutral-800 transition-colors">
+                <i data-lucide="layout" class="w-4 h-4 text-orange-500 shrink-0"></i>
+                <div class="flex flex-col">
+                  <span class="text-xs font-semibold text-neutral-900 dark:text-white">HTML5</span>
+                  <span class="text-[10px] font-mono text-neutral-500">Semantic UI</span>
+                </div>
+              </div>
+
+              <div class="col-span-2 flex items-center gap-2 p-2.5 rounded-xl border border-neutral-200/80 dark:border-neutral-800/80 bg-neutral-50/70 dark:bg-neutral-800/40 hover:bg-white dark:hover:bg-neutral-800 transition-colors">
+                <i data-lucide="palette" class="w-4 h-4 text-sky-500 shrink-0"></i>
+                <div class="flex flex-col">
+                  <span class="text-xs font-semibold text-neutral-900 dark:text-white">CSS3 / Styling</span>
+                  <span class="text-[10px] font-mono text-neutral-500">Flexbox, Grid, Animations & Responsive Design</span>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
 
-        <!-- Category 2: Frameworks & Tech -->
-        <div class="card-transition p-6 rounded-2xl border border-neutral-200/80 dark:border-neutral-800/80 bg-white/60 dark:bg-neutral-900/40 backdrop-blur-sm space-y-4">
-          <div class="flex items-center gap-2.5 text-neutral-900 dark:text-white font-bold text-sm">
-            <i data-lucide="layers" class="w-4 h-4 text-brand-500"></i>
-            <h4>Frameworks & Technologies</h4>
-          </div>
-          <div class="flex flex-wrap gap-2">
-            <span class="px-3 py-1.5 text-xs font-mono rounded-lg bg-brand-50 dark:bg-brand-950/60 text-brand-700 dark:text-brand-300 border border-brand-200 dark:border-brand-800 font-bold">Django</span>
-            <span class="px-3 py-1.5 text-xs font-mono rounded-lg bg-neutral-100 dark:bg-neutral-800 text-neutral-800 dark:text-neutral-200 border border-neutral-200/70 dark:border-neutral-700/70 font-semibold">RESTful APIs</span>
-            <span class="px-3 py-1.5 text-xs font-mono rounded-lg bg-neutral-100 dark:bg-neutral-800 text-neutral-800 dark:text-neutral-200 border border-neutral-200/70 dark:border-neutral-700/70 font-semibold">MVT Architecture</span>
-            <span class="px-3 py-1.5 text-xs font-mono rounded-lg bg-neutral-100 dark:bg-neutral-800 text-neutral-800 dark:text-neutral-200 border border-neutral-200/70 dark:border-neutral-700/70 font-semibold">Machine Learning</span>
-            <span class="px-3 py-1.5 text-xs font-mono rounded-lg bg-neutral-100 dark:bg-neutral-800 text-neutral-800 dark:text-neutral-200 border border-neutral-200/70 dark:border-neutral-700/70">Bootstrap</span>
+        <!-- Category 2: Frameworks & Full-Stack -->
+        <div class="card-transition p-6 rounded-3xl border border-neutral-200/90 dark:border-neutral-800/90 bg-white/70 dark:bg-neutral-900/50 backdrop-blur-md flex flex-col justify-between hover:border-brand-500/50 dark:hover:border-brand-500/50 transition-all duration-300 group shadow-sm hover:shadow-lg">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between border-b border-neutral-200/60 dark:border-neutral-800/60 pb-3.5">
+              <div class="flex items-center gap-2.5">
+                <div class="w-8 h-8 rounded-xl bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 flex items-center justify-center">
+                  <i data-lucide="layers" class="w-4 h-4"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-sm text-neutral-900 dark:text-white">Frameworks & Architecture</h4>
+                  <p class="text-[11px] font-mono text-neutral-500">Full-stack web & APIs</p>
+                </div>
+              </div>
+              <span class="text-[10px] font-mono font-semibold px-2 py-0.5 rounded-full bg-neutral-100 dark:bg-neutral-800 text-neutral-600 dark:text-neutral-400">5 Stack</span>
+            </div>
+
+            <div class="grid grid-cols-2 gap-2">
+              <div class="col-span-2 flex items-center gap-2 p-2.5 rounded-xl border border-emerald-500/30 bg-emerald-50/50 dark:bg-emerald-950/20 hover:border-emerald-500 transition-colors">
+                <i data-lucide="server" class="w-4 h-4 text-emerald-600 dark:text-emerald-400 shrink-0"></i>
+                <div class="flex flex-col">
+                  <div class="flex items-center gap-1.5">
+                    <span class="text-xs font-bold text-neutral-900 dark:text-white">Django (LTS)</span>
+                    <span class="text-[9px] font-mono font-bold px-1.5 py-0.2 rounded bg-emerald-500 text-white">Primary</span>
+                  </div>
+                  <span class="text-[10px] font-mono text-neutral-500">MVT, ORM, Auth, Signals & Templates</span>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-2 p-2.5 rounded-xl border border-neutral-200/80 dark:border-neutral-800/80 bg-neutral-50/70 dark:bg-neutral-800/40 hover:bg-white dark:hover:bg-neutral-800 transition-colors">
+                <i data-lucide="webhook" class="w-4 h-4 text-brand-500 shrink-0"></i>
+                <div class="flex flex-col">
+                  <span class="text-xs font-semibold text-neutral-900 dark:text-white">RESTful APIs</span>
+                  <span class="text-[10px] font-mono text-neutral-500">JSON Endpoints</span>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-2 p-2.5 rounded-xl border border-neutral-200/80 dark:border-neutral-800/80 bg-neutral-50/70 dark:bg-neutral-800/40 hover:bg-white dark:hover:bg-neutral-800 transition-colors">
+                <i data-lucide="component" class="w-4 h-4 text-indigo-500 shrink-0"></i>
+                <div class="flex flex-col">
+                  <span class="text-xs font-semibold text-neutral-900 dark:text-white">Tailwind CSS</span>
+                  <span class="text-[10px] font-mono text-neutral-500">Modern Layouts</span>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-2 p-2.5 rounded-xl border border-neutral-200/80 dark:border-neutral-800/80 bg-neutral-50/70 dark:bg-neutral-800/40 hover:bg-white dark:hover:bg-neutral-800 transition-colors">
+                <i data-lucide="boxes" class="w-4 h-4 text-sky-500 shrink-0"></i>
+                <div class="flex flex-col">
+                  <span class="text-xs font-semibold text-neutral-900 dark:text-white">Bootstrap</span>
+                  <span class="text-[10px] font-mono text-neutral-500">Rapid Prototyping</span>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-2 p-2.5 rounded-xl border border-neutral-200/80 dark:border-neutral-800/80 bg-neutral-50/70 dark:bg-neutral-800/40 hover:bg-white dark:hover:bg-neutral-800 transition-colors">
+                <i data-lucide="shield-check" class="w-4 h-4 text-rose-500 shrink-0"></i>
+                <div class="flex flex-col">
+                  <span class="text-xs font-semibold text-neutral-900 dark:text-white">Multi-Role RBAC</span>
+                  <span class="text-[10px] font-mono text-neutral-500">Access Control</span>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
 
-        <!-- Category 3: Emerging Tech & AI -->
-        <div class="card-transition p-6 rounded-2xl border border-neutral-200/80 dark:border-neutral-800/80 bg-white/60 dark:bg-neutral-900/40 backdrop-blur-sm space-y-4">
-          <div class="flex items-center gap-2.5 text-neutral-900 dark:text-white font-bold text-sm">
-            <i data-lucide="cpu" class="w-4 h-4 text-cyanAccent-500"></i>
-            <h4>Emerging Tech & AI Tools</h4>
-          </div>
-          <div class="flex flex-wrap gap-2">
-            <span class="px-3 py-1.5 text-xs font-mono rounded-lg bg-cyan-50 dark:bg-cyan-950/60 text-cyan-700 dark:text-cyan-300 border border-cyan-200 dark:border-cyan-800 font-bold">Artificial Intelligence</span>
-            <span class="px-3 py-1.5 text-xs font-mono rounded-lg bg-cyan-50 dark:bg-cyan-950/60 text-cyan-700 dark:text-cyan-300 border border-cyan-200 dark:border-cyan-800 font-bold">Large Language Models (LLM)</span>
-            <span class="px-3 py-1.5 text-xs font-mono rounded-lg bg-cyan-50 dark:bg-cyan-950/60 text-cyan-700 dark:text-cyan-300 border border-cyan-200 dark:border-cyan-800 font-bold">RAG Architecture</span>
-            <span class="px-3 py-1.5 text-xs font-mono rounded-lg bg-neutral-100 dark:bg-neutral-800 text-neutral-800 dark:text-neutral-200 border border-neutral-200/70 dark:border-neutral-700/70 font-semibold">ChromaDB</span>
-            <span class="px-3 py-1.5 text-xs font-mono rounded-lg bg-neutral-100 dark:bg-neutral-800 text-neutral-800 dark:text-neutral-200 border border-neutral-200/70 dark:border-neutral-700/70 font-semibold">Sentence-Transformers</span>
-            <span class="px-3 py-1.5 text-xs font-mono rounded-lg bg-neutral-100 dark:bg-neutral-800 text-neutral-800 dark:text-neutral-200 border border-neutral-200/70 dark:border-neutral-700/70 font-semibold">Groq API</span>
-            <span class="px-3 py-1.5 text-xs font-mono rounded-lg bg-neutral-100 dark:bg-neutral-800 text-neutral-800 dark:text-neutral-200 border border-neutral-200/70 dark:border-neutral-700/70 font-semibold">Web Speech API</span>
+        <!-- Category 3: Emerging Tech & Applied AI -->
+        <div class="card-transition p-6 rounded-3xl border border-cyan-500/30 dark:border-cyan-500/30 bg-gradient-to-br from-white via-white/95 to-cyan-50/20 dark:from-neutral-900/90 dark:via-neutral-900/60 dark:to-cyan-950/20 backdrop-blur-md flex flex-col justify-between hover:border-cyan-500 transition-all duration-300 group shadow-sm hover:shadow-lg">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between border-b border-neutral-200/60 dark:border-neutral-800/60 pb-3.5">
+              <div class="flex items-center gap-2.5">
+                <div class="w-8 h-8 rounded-xl bg-cyan-500/10 text-cyanAccent-600 dark:text-cyanAccent-400 flex items-center justify-center">
+                  <i data-lucide="cpu" class="w-4 h-4"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-sm text-neutral-900 dark:text-white">Applied AI & Machine Learning</h4>
+                  <p class="text-[11px] font-mono text-neutral-500">LLMs, RAG & Voice Systems</p>
+                </div>
+              </div>
+              <span class="text-[10px] font-mono font-bold px-2 py-0.5 rounded-full bg-cyan-500/10 text-cyanAccent-600 dark:text-cyanAccent-400 border border-cyan-500/30">AI Suite</span>
+            </div>
+
+            <div class="grid grid-cols-2 gap-2">
+              <div class="flex items-center gap-2 p-2.5 rounded-xl border border-neutral-200/80 dark:border-neutral-800/80 bg-neutral-50/70 dark:bg-neutral-800/40 hover:bg-white dark:hover:bg-neutral-800 transition-colors">
+                <i data-lucide="sparkles" class="w-4 h-4 text-cyanAccent-500 shrink-0"></i>
+                <div class="flex flex-col">
+                  <span class="text-xs font-semibold text-neutral-900 dark:text-white">LLM Integrations</span>
+                  <span class="text-[10px] font-mono text-neutral-500">Prompting & Guardrails</span>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-2 p-2.5 rounded-xl border border-neutral-200/80 dark:border-neutral-800/80 bg-neutral-50/70 dark:bg-neutral-800/40 hover:bg-white dark:hover:bg-neutral-800 transition-colors">
+                <i data-lucide="zap" class="w-4 h-4 text-amber-500 shrink-0"></i>
+                <div class="flex flex-col">
+                  <span class="text-xs font-semibold text-neutral-900 dark:text-white">Groq API</span>
+                  <span class="text-[10px] font-mono text-neutral-500">Ultra-fast Inference</span>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-2 p-2.5 rounded-xl border border-neutral-200/80 dark:border-neutral-800/80 bg-neutral-50/70 dark:bg-neutral-800/40 hover:bg-white dark:hover:bg-neutral-800 transition-colors">
+                <i data-lucide="git-branch" class="w-4 h-4 text-purple-500 shrink-0"></i>
+                <div class="flex flex-col">
+                  <span class="text-xs font-semibold text-neutral-900 dark:text-white">RAG Pipelines</span>
+                  <span class="text-[10px] font-mono text-neutral-500">Knowledge Retrieval</span>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-2 p-2.5 rounded-xl border border-neutral-200/80 dark:border-neutral-800/80 bg-neutral-50/70 dark:bg-neutral-800/40 hover:bg-white dark:hover:bg-neutral-800 transition-colors">
+                <i data-lucide="binary" class="w-4 h-4 text-brand-500 shrink-0"></i>
+                <div class="flex flex-col">
+                  <span class="text-xs font-semibold text-neutral-900 dark:text-white">Embeddings</span>
+                  <span class="text-[10px] font-mono text-neutral-500">Sentence Transformers</span>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-2 p-2.5 rounded-xl border border-neutral-200/80 dark:border-neutral-800/80 bg-neutral-50/70 dark:bg-neutral-800/40 hover:bg-white dark:hover:bg-neutral-800 transition-colors">
+                <i data-lucide="mic" class="w-4 h-4 text-rose-500 shrink-0"></i>
+                <div class="flex flex-col">
+                  <span class="text-xs font-semibold text-neutral-900 dark:text-white">Web Speech API</span>
+                  <span class="text-[10px] font-mono text-neutral-500">STT & TTS Voice</span>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-2 p-2.5 rounded-xl border border-neutral-200/80 dark:border-neutral-800/80 bg-neutral-50/70 dark:bg-neutral-800/40 hover:bg-white dark:hover:bg-neutral-800 transition-colors">
+                <i data-lucide="scan-line" class="w-4 h-4 text-emerald-500 shrink-0"></i>
+                <div class="flex flex-col">
+                  <span class="text-xs font-semibold text-neutral-900 dark:text-white">Multimodal Vision</span>
+                  <span class="text-[10px] font-mono text-neutral-500">Gemini & OpenCV</span>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
 
         <!-- Category 4: Databases -->
-        <div class="card-transition p-6 rounded-2xl border border-neutral-200/80 dark:border-neutral-800/80 bg-white/60 dark:bg-neutral-900/40 backdrop-blur-sm space-y-4">
-          <div class="flex items-center gap-2.5 text-neutral-900 dark:text-white font-bold text-sm">
-            <i data-lucide="database" class="w-4 h-4 text-brand-500"></i>
-            <h4>Databases & Relational Storage</h4>
-          </div>
-          <div class="flex flex-wrap gap-2">
-            <span class="px-3 py-1.5 text-xs font-mono rounded-lg bg-neutral-100 dark:bg-neutral-800 text-neutral-800 dark:text-neutral-200 border border-neutral-200/70 dark:border-neutral-700/70 font-semibold">MySQL</span>
-            <span class="px-3 py-1.5 text-xs font-mono rounded-lg bg-neutral-100 dark:bg-neutral-800 text-neutral-800 dark:text-neutral-200 border border-neutral-200/70 dark:border-neutral-700/70 font-semibold">MongoDB</span>
-            <span class="px-3 py-1.5 text-xs font-mono rounded-lg bg-neutral-100 dark:bg-neutral-800 text-neutral-800 dark:text-neutral-200 border border-neutral-200/70 dark:border-neutral-700/70 font-semibold">SQLite</span>
-            <span class="px-3 py-1.5 text-xs font-mono rounded-lg bg-neutral-100 dark:bg-neutral-800 text-neutral-800 dark:text-neutral-200 border border-neutral-200/70 dark:border-neutral-700/70 font-semibold">Oracle SQL</span>
-            <span class="px-3 py-1.5 text-xs font-mono rounded-lg bg-neutral-100 dark:bg-neutral-800 text-neutral-800 dark:text-neutral-200 border border-neutral-200/70 dark:border-neutral-700/70">RDBMS</span>
+        <div class="card-transition p-6 rounded-3xl border border-neutral-200/90 dark:border-neutral-800/90 bg-white/70 dark:bg-neutral-900/50 backdrop-blur-md flex flex-col justify-between hover:border-brand-500/50 dark:hover:border-brand-500/50 transition-all duration-300 group shadow-sm hover:shadow-lg">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between border-b border-neutral-200/60 dark:border-neutral-800/60 pb-3.5">
+              <div class="flex items-center gap-2.5">
+                <div class="w-8 h-8 rounded-xl bg-blue-500/10 text-blue-600 dark:text-blue-400 flex items-center justify-center">
+                  <i data-lucide="database" class="w-4 h-4"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-sm text-neutral-900 dark:text-white">Databases & Storage</h4>
+                  <p class="text-[11px] font-mono text-neutral-500">Relational & Document</p>
+                </div>
+              </div>
+              <span class="text-[10px] font-mono font-semibold px-2 py-0.5 rounded-full bg-neutral-100 dark:bg-neutral-800 text-neutral-600 dark:text-neutral-400">5 Engines</span>
+            </div>
+
+            <div class="grid grid-cols-2 gap-2">
+              <div class="flex items-center gap-2 p-2.5 rounded-xl border border-neutral-200/80 dark:border-neutral-800/80 bg-neutral-50/70 dark:bg-neutral-800/40 hover:bg-white dark:hover:bg-neutral-800 transition-colors">
+                <i data-lucide="database" class="w-4 h-4 text-blue-500 shrink-0"></i>
+                <div class="flex flex-col">
+                  <span class="text-xs font-semibold text-neutral-900 dark:text-white">PostgreSQL</span>
+                  <span class="text-[10px] font-mono text-neutral-500">Production RDBMS</span>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-2 p-2.5 rounded-xl border border-neutral-200/80 dark:border-neutral-800/80 bg-neutral-50/70 dark:bg-neutral-800/40 hover:bg-white dark:hover:bg-neutral-800 transition-colors">
+                <i data-lucide="database" class="w-4 h-4 text-sky-500 shrink-0"></i>
+                <div class="flex flex-col">
+                  <span class="text-xs font-semibold text-neutral-900 dark:text-white">MySQL</span>
+                  <span class="text-[10px] font-mono text-neutral-500">ACID Schemas</span>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-2 p-2.5 rounded-xl border border-neutral-200/80 dark:border-neutral-800/80 bg-neutral-50/70 dark:bg-neutral-800/40 hover:bg-white dark:hover:bg-neutral-800 transition-colors">
+                <i data-lucide="hard-drive" class="w-4 h-4 text-emerald-500 shrink-0"></i>
+                <div class="flex flex-col">
+                  <span class="text-xs font-semibold text-neutral-900 dark:text-white">MongoDB</span>
+                  <span class="text-[10px] font-mono text-neutral-500">Document Store</span>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-2 p-2.5 rounded-xl border border-neutral-200/80 dark:border-neutral-800/80 bg-neutral-50/70 dark:bg-neutral-800/40 hover:bg-white dark:hover:bg-neutral-800 transition-colors">
+                <i data-lucide="file-check-2" class="w-4 h-4 text-indigo-500 shrink-0"></i>
+                <div class="flex flex-col">
+                  <span class="text-xs font-semibold text-neutral-900 dark:text-white">SQLite</span>
+                  <span class="text-[10px] font-mono text-neutral-500">Dev & Embedded</span>
+                </div>
+              </div>
+
+              <div class="col-span-2 flex items-center gap-2 p-2.5 rounded-xl border border-neutral-200/80 dark:border-neutral-800/80 bg-neutral-50/70 dark:bg-neutral-800/40 hover:bg-white dark:hover:bg-neutral-800 transition-colors">
+                <i data-lucide="table-2" class="w-4 h-4 text-red-500 shrink-0"></i>
+                <div class="flex flex-col">
+                  <span class="text-xs font-semibold text-neutral-900 dark:text-white">Oracle SQL & Data Modeling</span>
+                  <span class="text-[10px] font-mono text-neutral-500">Relational normalization, foreign keys & indexes</span>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
 
-        <!-- Category 5: Tools & Environment -->
-        <div class="card-transition p-6 rounded-2xl border border-neutral-200/80 dark:border-neutral-800/80 bg-white/60 dark:bg-neutral-900/40 backdrop-blur-sm space-y-4">
-          <div class="flex items-center gap-2.5 text-neutral-900 dark:text-white font-bold text-sm">
-            <i data-lucide="terminal" class="w-4 h-4 text-brand-500"></i>
-            <h4>Development Tools</h4>
-          </div>
-          <div class="flex flex-wrap gap-2">
-            <span class="px-3 py-1.5 text-xs font-mono rounded-lg bg-neutral-100 dark:bg-neutral-800 text-neutral-800 dark:text-neutral-200 border border-neutral-200/70 dark:border-neutral-700/70 font-semibold">Git</span>
-            <span class="px-3 py-1.5 text-xs font-mono rounded-lg bg-neutral-100 dark:bg-neutral-800 text-neutral-800 dark:text-neutral-200 border border-neutral-200/70 dark:border-neutral-700/70 font-semibold">GitHub</span>
-            <span class="px-3 py-1.5 text-xs font-mono rounded-lg bg-neutral-100 dark:bg-neutral-800 text-neutral-800 dark:text-neutral-200 border border-neutral-200/70 dark:border-neutral-700/70 font-semibold">Visual Studio Code</span>
+        <!-- Category 5: Tools & DevOps -->
+        <div class="card-transition p-6 rounded-3xl border border-neutral-200/90 dark:border-neutral-800/90 bg-white/70 dark:bg-neutral-900/50 backdrop-blur-md flex flex-col justify-between hover:border-brand-500/50 dark:hover:border-brand-500/50 transition-all duration-300 group shadow-sm hover:shadow-lg">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between border-b border-neutral-200/60 dark:border-neutral-800/60 pb-3.5">
+              <div class="flex items-center gap-2.5">
+                <div class="w-8 h-8 rounded-xl bg-violet-500/10 text-violet-600 dark:text-violet-400 flex items-center justify-center">
+                  <i data-lucide="wrench" class="w-4 h-4"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-sm text-neutral-900 dark:text-white">Developer Tools & DevOps</h4>
+                  <p class="text-[11px] font-mono text-neutral-500">Workflow & Environments</p>
+                </div>
+              </div>
+              <span class="text-[10px] font-mono font-semibold px-2 py-0.5 rounded-full bg-neutral-100 dark:bg-neutral-800 text-neutral-600 dark:text-neutral-400">Dev Suite</span>
+            </div>
+
+            <div class="grid grid-cols-2 gap-2">
+              <div class="flex items-center gap-2 p-2.5 rounded-xl border border-neutral-200/80 dark:border-neutral-800/80 bg-neutral-50/70 dark:bg-neutral-800/40 hover:bg-white dark:hover:bg-neutral-800 transition-colors">
+                <i data-lucide="git-commit" class="w-4 h-4 text-orange-500 shrink-0"></i>
+                <div class="flex flex-col">
+                  <span class="text-xs font-semibold text-neutral-900 dark:text-white">Git</span>
+                  <span class="text-[10px] font-mono text-neutral-500">Version Control</span>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-2 p-2.5 rounded-xl border border-neutral-200/80 dark:border-neutral-800/80 bg-neutral-50/70 dark:bg-neutral-800/40 hover:bg-white dark:hover:bg-neutral-800 transition-colors">
+                <i data-lucide="github" class="w-4 h-4 text-neutral-800 dark:text-neutral-200 shrink-0"></i>
+                <div class="flex flex-col">
+                  <span class="text-xs font-semibold text-neutral-900 dark:text-white">GitHub</span>
+                  <span class="text-[10px] font-mono text-neutral-500">CI / CD & Collab</span>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-2 p-2.5 rounded-xl border border-neutral-200/80 dark:border-neutral-800/80 bg-neutral-50/70 dark:bg-neutral-800/40 hover:bg-white dark:hover:bg-neutral-800 transition-colors">
+                <i data-lucide="code" class="w-4 h-4 text-sky-500 shrink-0"></i>
+                <div class="flex flex-col">
+                  <span class="text-xs font-semibold text-neutral-900 dark:text-white">VS Code</span>
+                  <span class="text-[10px] font-mono text-neutral-500">IDE & Extensions</span>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-2 p-2.5 rounded-xl border border-neutral-200/80 dark:border-neutral-800/80 bg-neutral-50/70 dark:bg-neutral-800/40 hover:bg-white dark:hover:bg-neutral-800 transition-colors">
+                <i data-lucide="cloud" class="w-4 h-4 text-teal-500 shrink-0"></i>
+                <div class="flex flex-col">
+                  <span class="text-xs font-semibold text-neutral-900 dark:text-white">Cloud Hosting</span>
+                  <span class="text-[10px] font-mono text-neutral-500">Render / PaaS</span>
+                </div>
+              </div>
+
+              <div class="col-span-2 flex items-center gap-2 p-2.5 rounded-xl border border-neutral-200/80 dark:border-neutral-800/80 bg-neutral-50/70 dark:bg-neutral-800/40 hover:bg-white dark:hover:bg-neutral-800 transition-colors">
+                <i data-lucide="check-square" class="w-4 h-4 text-brand-500 shrink-0"></i>
+                <div class="flex flex-col">
+                  <span class="text-xs font-semibold text-neutral-900 dark:text-white">Automated Testing & QA</span>
+                  <span class="text-[10px] font-mono text-neutral-500">Unit test suites, concurrency checks & edge-case validation</span>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
 
-        <!-- Category 6: Soft Skills -->
-        <div class="card-transition p-6 rounded-2xl border border-neutral-200/80 dark:border-neutral-800/80 bg-white/60 dark:bg-neutral-900/40 backdrop-blur-sm space-y-4">
-          <div class="flex items-center gap-2.5 text-neutral-900 dark:text-white font-bold text-sm">
-            <i data-lucide="users" class="w-4 h-4 text-brand-500"></i>
-            <h4>Professional Competencies</h4>
-          </div>
-          <div class="flex flex-wrap gap-2">
-            <span class="px-3 py-1.5 text-xs font-mono rounded-lg bg-neutral-100 dark:bg-neutral-800 text-neutral-800 dark:text-neutral-200 border border-neutral-200/70 dark:border-neutral-700/70">Communication</span>
-            <span class="px-3 py-1.5 text-xs font-mono rounded-lg bg-neutral-100 dark:bg-neutral-800 text-neutral-800 dark:text-neutral-200 border border-neutral-200/70 dark:border-neutral-700/70">Team Collaboration</span>
-            <span class="px-3 py-1.5 text-xs font-mono rounded-lg bg-neutral-100 dark:bg-neutral-800 text-neutral-800 dark:text-neutral-200 border border-neutral-200/70 dark:border-neutral-700/70">Problem Solving</span>
-            <span class="px-3 py-1.5 text-xs font-mono rounded-lg bg-neutral-100 dark:bg-neutral-800 text-neutral-800 dark:text-neutral-200 border border-neutral-200/70 dark:border-neutral-700/70">Adaptability</span>
-            <span class="px-3 py-1.5 text-xs font-mono rounded-lg bg-neutral-100 dark:bg-neutral-800 text-neutral-800 dark:text-neutral-200 border border-neutral-200/70 dark:border-neutral-700/70">Time Management</span>
+        <!-- Category 6: Engineering Practices -->
+        <div class="card-transition p-6 rounded-3xl border border-neutral-200/90 dark:border-neutral-800/90 bg-white/70 dark:bg-neutral-900/50 backdrop-blur-md flex flex-col justify-between hover:border-brand-500/50 dark:hover:border-brand-500/50 transition-all duration-300 group shadow-sm hover:shadow-lg">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between border-b border-neutral-200/60 dark:border-neutral-800/60 pb-3.5">
+              <div class="flex items-center gap-2.5">
+                <div class="w-8 h-8 rounded-xl bg-amber-500/10 text-amber-600 dark:text-amber-400 flex items-center justify-center">
+                  <i data-lucide="briefcase" class="w-4 h-4"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-sm text-neutral-900 dark:text-white">Engineering Practices</h4>
+                  <p class="text-[11px] font-mono text-neutral-500">Delivery & Collaboration</p>
+                </div>
+              </div>
+              <span class="text-[10px] font-mono font-semibold px-2 py-0.5 rounded-full bg-neutral-100 dark:bg-neutral-800 text-neutral-600 dark:text-neutral-400">Core</span>
+            </div>
+
+            <div class="grid grid-cols-2 gap-2">
+              <div class="flex items-center gap-2 p-2.5 rounded-xl border border-neutral-200/80 dark:border-neutral-800/80 bg-neutral-50/70 dark:bg-neutral-800/40 hover:bg-white dark:hover:bg-neutral-800 transition-colors">
+                <i data-lucide="shield-alert" class="w-4 h-4 text-emerald-500 shrink-0"></i>
+                <div class="flex flex-col">
+                  <span class="text-xs font-semibold text-neutral-900 dark:text-white">Problem Solving</span>
+                  <span class="text-[10px] font-mono text-neutral-500">Analytical Debugging</span>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-2 p-2.5 rounded-xl border border-neutral-200/80 dark:border-neutral-800/80 bg-neutral-50/70 dark:bg-neutral-800/40 hover:bg-white dark:hover:bg-neutral-800 transition-colors">
+                <i data-lucide="users-2" class="w-4 h-4 text-brand-500 shrink-0"></i>
+                <div class="flex flex-col">
+                  <span class="text-xs font-semibold text-neutral-900 dark:text-white">Team Collaboration</span>
+                  <span class="text-[10px] font-mono text-neutral-500">Peer Code Reviews</span>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-2 p-2.5 rounded-xl border border-neutral-200/80 dark:border-neutral-800/80 bg-neutral-50/70 dark:bg-neutral-800/40 hover:bg-white dark:hover:bg-neutral-800 transition-colors">
+                <i data-lucide="message-square" class="w-4 h-4 text-cyanAccent-500 shrink-0"></i>
+                <div class="flex flex-col">
+                  <span class="text-xs font-semibold text-neutral-900 dark:text-white">Client Comms</span>
+                  <span class="text-[10px] font-mono text-neutral-500">Requirements & Demos</span>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-2 p-2.5 rounded-xl border border-neutral-200/80 dark:border-neutral-800/80 bg-neutral-50/70 dark:bg-neutral-800/40 hover:bg-white dark:hover:bg-neutral-800 transition-colors">
+                <i data-lucide="clock" class="w-4 h-4 text-amber-500 shrink-0"></i>
+                <div class="flex flex-col">
+                  <span class="text-xs font-semibold text-neutral-900 dark:text-white">Time Management</span>
+                  <span class="text-[10px] font-mono text-neutral-500">Milestone Delivery</span>
+                </div>
+              </div>
+
+              <div class="col-span-2 flex items-center gap-2 p-2.5 rounded-xl border border-neutral-200/80 dark:border-neutral-800/80 bg-neutral-50/70 dark:bg-neutral-800/40 hover:bg-white dark:hover:bg-neutral-800 transition-colors">
+                <i data-lucide="refresh-cw" class="w-4 h-4 text-indigo-500 shrink-0"></i>
+                <div class="flex flex-col">
+                  <span class="text-xs font-semibold text-neutral-900 dark:text-white">Agile & Iterative Delivery</span>
+                  <span class="text-[10px] font-mono text-neutral-500">Rapid feedback loops and maintainable code documentation</span>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
 
