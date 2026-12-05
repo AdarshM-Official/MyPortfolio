@@ -420,182 +420,173 @@
     </section>
 
 
-    <!-- ================= 3. SKILLS SECTION (SUBTLE ARCHITECTURAL MATRIX) ================= -->
-    <section id="skills" class="w-full space-y-8 scroll-mt-24 reveal">
+    <!-- ================= 3. SKILLS SECTION (DUAL-TRACK SPECIFICATION LEDGER) ================= -->
+    <section id="skills" class="w-full space-y-10 scroll-mt-24 reveal">
       <div class="flex items-center gap-3">
-        <h2 class="text-xs font-mono uppercase tracking-wider text-brand-600 dark:text-brand-400 font-bold">02 // Technical Skills</h2>
+        <h2 class="text-xs font-mono uppercase tracking-wider text-brand-600 dark:text-brand-400 font-bold">02 // Development &amp; Quality Assurance</h2>
         <div class="h-px bg-neutral-200 dark:bg-neutral-800 flex-1"></div>
       </div>
 
-      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
-        <div class="space-y-1.5">
+      <!-- Header & Discipline Switcher -->
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+        <div class="space-y-2">
           <h3 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-neutral-900 dark:text-white">
-            Technologies &amp; Core Competencies
+            Engineering &amp; Testing Capabilities
           </h3>
-          <p class="text-sm text-neutral-600 dark:text-neutral-400 max-w-2xl">
-            Production-tested stack across backend systems, applied AI pipelines, relational data modeling, and full-stack delivery.
+          <p class="text-sm sm:text-base text-neutral-600 dark:text-neutral-400 max-w-2xl leading-relaxed">
+            Combining full-stack Python/Django &amp; AI development with disciplined manual testing, structured test analysis, and defect reporting.
           </p>
         </div>
-        <div class="inline-flex items-center gap-2 text-[11px] font-mono text-neutral-500 dark:text-neutral-400 shrink-0">
-          <span class="w-1.5 h-1.5 rounded-full bg-brand-500"></span>
-          <span>Core specialization</span>
+
+        <div class="inline-flex items-center gap-1 p-1 rounded-xl border border-neutral-200/90 dark:border-neutral-800/90 bg-neutral-100/80 dark:bg-neutral-900/80 backdrop-blur-md self-start lg:self-auto">
+          <button type="button" onclick="filterSkills('all')" class="skill-filter px-3.5 py-1.5 rounded-lg text-xs font-mono font-bold transition-all bg-white dark:bg-neutral-800 text-neutral-900 dark:text-white shadow-sm" data-filter="all">All</button>
+          <button type="button" onclick="filterSkills('dev')" class="skill-filter px-3.5 py-1.5 rounded-lg text-xs font-mono font-semibold transition-all text-neutral-600 dark:text-neutral-400 hover:text-neutral-900 dark:hover:text-white" data-filter="dev">Development</button>
+          <button type="button" onclick="filterSkills('qa')" class="skill-filter px-3.5 py-1.5 rounded-lg text-xs font-mono font-semibold transition-all text-neutral-600 dark:text-neutral-400 hover:text-neutral-900 dark:hover:text-white" data-filter="qa">Testing &amp; QA</button>
         </div>
       </div>
 
-      <!-- Unified Hairline-Divided Matrix -->
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-px bg-neutral-200/80 dark:bg-neutral-800/80 rounded-2xl overflow-hidden border border-neutral-200/80 dark:border-neutral-800/80 shadow-sm">
-
-        <!-- 01: Programming Languages -->
-        <div class="group bg-white/85 dark:bg-neutral-950/75 hover:bg-neutral-50/90 dark:hover:bg-neutral-900/70 backdrop-blur-sm p-6 sm:p-7 transition-colors duration-200 flex flex-col justify-between gap-5">
-          <div class="space-y-2">
-            <div class="flex items-center justify-between">
-              <div class="flex items-center gap-2.5">
-                <i data-lucide="code-2" class="w-4 h-4 text-neutral-400 dark:text-neutral-500 group-hover:text-brand-500 dark:group-hover:text-brand-400 transition-colors"></i>
-                <h4 class="font-semibold text-sm text-neutral-900 dark:text-white">Programming Languages</h4>
-              </div>
-              <span class="text-[11px] font-mono text-neutral-400 dark:text-neutral-600">01</span>
-            </div>
-            <p class="text-xs text-neutral-500 dark:text-neutral-400 leading-relaxed">
-              Core application logic, relational querying, and responsive browser interfaces.
-            </p>
+      <!-- Dual-Pillar Overview Strip -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div data-track="dev" class="skill-pillar transition-opacity duration-200 pl-5 border-l-2 border-brand-500/80 py-1 space-y-2">
+          <div class="flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-brand-600 dark:text-brand-400 font-semibold">
+            <i data-lucide="terminal" class="w-3.5 h-3.5"></i>
+            <span>Track 01 &middot; Software &amp; AI Development</span>
           </div>
-          <div class="flex flex-wrap gap-2">
-            <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md text-xs font-medium bg-brand-500/[0.07] dark:bg-brand-500/10 text-neutral-900 dark:text-neutral-100 border border-brand-500/25">
-              <span class="w-1.5 h-1.5 rounded-full bg-brand-500"></span>Python
-            </span>
-            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-neutral-100/80 dark:bg-neutral-900 text-neutral-700 dark:text-neutral-300 border border-neutral-200/80 dark:border-neutral-800">JavaScript (ES6+)</span>
-            <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md text-xs font-medium bg-brand-500/[0.07] dark:bg-brand-500/10 text-neutral-900 dark:text-neutral-100 border border-brand-500/25">
-              <span class="w-1.5 h-1.5 rounded-full bg-brand-500"></span>SQL
-            </span>
-            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-neutral-100/80 dark:bg-neutral-900 text-neutral-700 dark:text-neutral-300 border border-neutral-200/80 dark:border-neutral-800">HTML5</span>
-            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-neutral-100/80 dark:bg-neutral-900 text-neutral-700 dark:text-neutral-300 border border-neutral-200/80 dark:border-neutral-800">CSS3</span>
+          <p class="text-sm text-neutral-700 dark:text-neutral-300 leading-relaxed">
+            Architecting scalable Django backends, RESTful APIs, normalized SQL schemas, and applied LLM/RAG workflows from concept to deployment.
+          </p>
+        </div>
+
+        <div data-track="qa" class="skill-pillar transition-opacity duration-200 pl-5 border-l-2 border-emerald-500/80 py-1 space-y-2">
+          <div class="flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-emerald-600 dark:text-emerald-400 font-semibold">
+            <i data-lucide="shield-check" class="w-3.5 h-3.5"></i>
+            <span>Track 02 &middot; Software Testing &amp; QA</span>
+          </div>
+          <p class="text-sm text-neutral-700 dark:text-neutral-300 leading-relaxed">
+            Validating functional reliability through requirement test analysis, structured test case writing, manual execution, and clear defect reporting.
+          </p>
+        </div>
+      </div>
+
+      <!-- Specification Ledger -->
+      <div class="border-y border-neutral-200/80 dark:border-neutral-800/80 divide-y divide-neutral-200/80 dark:divide-neutral-800/80 bg-white/40 dark:bg-neutral-950/30 backdrop-blur-sm">
+
+        <!-- DEV 01 -->
+        <div data-discipline="dev" class="skill-row py-6 px-2 sm:px-4 grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-8 items-start hover:bg-neutral-100/40 dark:hover:bg-neutral-900/30 transition-colors">
+          <div class="lg:col-span-4 space-y-1">
+            <div class="flex items-center gap-2">
+              <span class="text-[10px] font-mono font-semibold uppercase tracking-wider px-2 py-0.5 rounded bg-brand-500/10 text-brand-600 dark:text-brand-400">DEV &middot; 01</span>
+              <h4 class="text-sm font-bold text-neutral-900 dark:text-white">Languages &amp; Web Architecture</h4>
+            </div>
+            <p class="text-xs text-neutral-500 dark:text-neutral-400">Core programming languages, backend frameworks, and UI foundations.</p>
+          </div>
+          <div class="lg:col-span-8 flex flex-wrap gap-2">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-neutral-900 text-white dark:bg-white dark:text-neutral-950">Python</span>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-neutral-900 text-white dark:bg-white dark:text-neutral-950">Django (LTS)</span>
+            <span class="px-3 py-1 rounded-full text-xs font-medium bg-neutral-100 dark:bg-neutral-900 text-neutral-700 dark:text-neutral-300 border border-neutral-200/80 dark:border-neutral-800">RESTful APIs</span>
+            <span class="px-3 py-1 rounded-full text-xs font-medium bg-neutral-100 dark:bg-neutral-900 text-neutral-700 dark:text-neutral-300 border border-neutral-200/80 dark:border-neutral-800">JavaScript (ES6+)</span>
+            <span class="px-3 py-1 rounded-full text-xs font-medium bg-neutral-100 dark:bg-neutral-900 text-neutral-700 dark:text-neutral-300 border border-neutral-200/80 dark:border-neutral-800">SQL</span>
+            <span class="px-3 py-1 rounded-full text-xs font-medium bg-neutral-100 dark:bg-neutral-900 text-neutral-700 dark:text-neutral-300 border border-neutral-200/80 dark:border-neutral-800">Multi-Role RBAC</span>
+            <span class="px-3 py-1 rounded-full text-xs font-medium bg-neutral-100 dark:bg-neutral-900 text-neutral-700 dark:text-neutral-300 border border-neutral-200/80 dark:border-neutral-800">HTML5 &amp; CSS3</span>
+            <span class="px-3 py-1 rounded-full text-xs font-medium bg-neutral-100 dark:bg-neutral-900 text-neutral-700 dark:text-neutral-300 border border-neutral-200/80 dark:border-neutral-800">Tailwind CSS</span>
+            <span class="px-3 py-1 rounded-full text-xs font-medium bg-neutral-100 dark:bg-neutral-900 text-neutral-700 dark:text-neutral-300 border border-neutral-200/80 dark:border-neutral-800">Bootstrap</span>
           </div>
         </div>
 
-        <!-- 02: Frameworks & Architecture -->
-        <div class="group bg-white/85 dark:bg-neutral-950/75 hover:bg-neutral-50/90 dark:hover:bg-neutral-900/70 backdrop-blur-sm p-6 sm:p-7 transition-colors duration-200 flex flex-col justify-between gap-5">
-          <div class="space-y-2">
-            <div class="flex items-center justify-between">
-              <div class="flex items-center gap-2.5">
-                <i data-lucide="layers" class="w-4 h-4 text-neutral-400 dark:text-neutral-500 group-hover:text-brand-500 dark:group-hover:text-brand-400 transition-colors"></i>
-                <h4 class="font-semibold text-sm text-neutral-900 dark:text-white">Frameworks &amp; Architecture</h4>
-              </div>
-              <span class="text-[11px] font-mono text-neutral-400 dark:text-neutral-600">02</span>
+        <!-- DEV 02 -->
+        <div data-discipline="dev" class="skill-row py-6 px-2 sm:px-4 grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-8 items-start hover:bg-neutral-100/40 dark:hover:bg-neutral-900/30 transition-colors">
+          <div class="lg:col-span-4 space-y-1">
+            <div class="flex items-center gap-2">
+              <span class="text-[10px] font-mono font-semibold uppercase tracking-wider px-2 py-0.5 rounded bg-brand-500/10 text-brand-600 dark:text-brand-400">DEV &middot; 02</span>
+              <h4 class="text-sm font-bold text-neutral-900 dark:text-white">Applied AI &amp; Machine Learning</h4>
             </div>
-            <p class="text-xs text-neutral-500 dark:text-neutral-400 leading-relaxed">
-              Full-stack MVT services, API contracts, role-based access, and UI systems.
-            </p>
+            <p class="text-xs text-neutral-500 dark:text-neutral-400">LLM orchestration, retrieval pipelines, computer vision, and voice UX.</p>
           </div>
-          <div class="flex flex-wrap gap-2">
-            <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md text-xs font-medium bg-brand-500/[0.07] dark:bg-brand-500/10 text-neutral-900 dark:text-neutral-100 border border-brand-500/25">
-              <span class="w-1.5 h-1.5 rounded-full bg-brand-500"></span>Django (LTS)
-            </span>
-            <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md text-xs font-medium bg-brand-500/[0.07] dark:bg-brand-500/10 text-neutral-900 dark:text-neutral-100 border border-brand-500/25">
-              <span class="w-1.5 h-1.5 rounded-full bg-brand-500"></span>RESTful APIs
-            </span>
-            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-neutral-100/80 dark:bg-neutral-900 text-neutral-700 dark:text-neutral-300 border border-neutral-200/80 dark:border-neutral-800">Multi-Role RBAC</span>
-            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-neutral-100/80 dark:bg-neutral-900 text-neutral-700 dark:text-neutral-300 border border-neutral-200/80 dark:border-neutral-800">Tailwind CSS</span>
-            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-neutral-100/80 dark:bg-neutral-900 text-neutral-700 dark:text-neutral-300 border border-neutral-200/80 dark:border-neutral-800">Bootstrap</span>
+          <div class="lg:col-span-8 flex flex-wrap gap-2">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-brand-500/10 text-brand-700 dark:text-brand-300 border border-brand-500/25">LLM Integrations</span>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-brand-500/10 text-brand-700 dark:text-brand-300 border border-brand-500/25">RAG Pipelines</span>
+            <span class="px-3 py-1 rounded-full text-xs font-medium bg-neutral-100 dark:bg-neutral-900 text-neutral-700 dark:text-neutral-300 border border-neutral-200/80 dark:border-neutral-800">Groq &amp; Gemini APIs</span>
+            <span class="px-3 py-1 rounded-full text-xs font-medium bg-neutral-100 dark:bg-neutral-900 text-neutral-700 dark:text-neutral-300 border border-neutral-200/80 dark:border-neutral-800">Sentence Transformers</span>
+            <span class="px-3 py-1 rounded-full text-xs font-medium bg-neutral-100 dark:bg-neutral-900 text-neutral-700 dark:text-neutral-300 border border-neutral-200/80 dark:border-neutral-800">OpenCV Vision</span>
+            <span class="px-3 py-1 rounded-full text-xs font-medium bg-neutral-100 dark:bg-neutral-900 text-neutral-700 dark:text-neutral-300 border border-neutral-200/80 dark:border-neutral-800">Web Speech API (STT/TTS)</span>
           </div>
         </div>
 
-        <!-- 03: Applied AI & Machine Learning -->
-        <div class="group bg-white/85 dark:bg-neutral-950/75 hover:bg-neutral-50/90 dark:hover:bg-neutral-900/70 backdrop-blur-sm p-6 sm:p-7 transition-colors duration-200 flex flex-col justify-between gap-5">
-          <div class="space-y-2">
-            <div class="flex items-center justify-between">
-              <div class="flex items-center gap-2.5">
-                <i data-lucide="cpu" class="w-4 h-4 text-neutral-400 dark:text-neutral-500 group-hover:text-brand-500 dark:group-hover:text-brand-400 transition-colors"></i>
-                <h4 class="font-semibold text-sm text-neutral-900 dark:text-white">Applied AI &amp; Machine Learning</h4>
-              </div>
-              <span class="text-[11px] font-mono text-neutral-400 dark:text-neutral-600">03</span>
+        <!-- DEV 03 -->
+        <div data-discipline="dev" class="skill-row py-6 px-2 sm:px-4 grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-8 items-start hover:bg-neutral-100/40 dark:hover:bg-neutral-900/30 transition-colors">
+          <div class="lg:col-span-4 space-y-1">
+            <div class="flex items-center gap-2">
+              <span class="text-[10px] font-mono font-semibold uppercase tracking-wider px-2 py-0.5 rounded bg-brand-500/10 text-brand-600 dark:text-brand-400">DEV &middot; 03</span>
+              <h4 class="text-sm font-bold text-neutral-900 dark:text-white">Databases, Tooling &amp; Delivery</h4>
             </div>
-            <p class="text-xs text-neutral-500 dark:text-neutral-400 leading-relaxed">
-              Retrieval-augmented systems, fast inference APIs, multimodal parsing, and voice.
-            </p>
+            <p class="text-xs text-neutral-500 dark:text-neutral-400">Relational &amp; document stores, version control, and cloud deployment.</p>
           </div>
-          <div class="flex flex-wrap gap-2">
-            <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md text-xs font-medium bg-brand-500/[0.07] dark:bg-brand-500/10 text-neutral-900 dark:text-neutral-100 border border-brand-500/25">
-              <span class="w-1.5 h-1.5 rounded-full bg-brand-500"></span>LLM Integrations
-            </span>
-            <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md text-xs font-medium bg-brand-500/[0.07] dark:bg-brand-500/10 text-neutral-900 dark:text-neutral-100 border border-brand-500/25">
-              <span class="w-1.5 h-1.5 rounded-full bg-brand-500"></span>RAG Pipelines
-            </span>
-            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-neutral-100/80 dark:bg-neutral-900 text-neutral-700 dark:text-neutral-300 border border-neutral-200/80 dark:border-neutral-800">Groq &amp; Gemini APIs</span>
-            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-neutral-100/80 dark:bg-neutral-900 text-neutral-700 dark:text-neutral-300 border border-neutral-200/80 dark:border-neutral-800">Sentence Transformers</span>
-            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-neutral-100/80 dark:bg-neutral-900 text-neutral-700 dark:text-neutral-300 border border-neutral-200/80 dark:border-neutral-800">OpenCV Vision</span>
-            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-neutral-100/80 dark:bg-neutral-900 text-neutral-700 dark:text-neutral-300 border border-neutral-200/80 dark:border-neutral-800">Web Speech (STT/TTS)</span>
+          <div class="lg:col-span-8 flex flex-wrap gap-2">
+            <span class="px-3 py-1 rounded-full text-xs font-medium bg-neutral-100 dark:bg-neutral-900 text-neutral-700 dark:text-neutral-300 border border-neutral-200/80 dark:border-neutral-800">PostgreSQL</span>
+            <span class="px-3 py-1 rounded-full text-xs font-medium bg-neutral-100 dark:bg-neutral-900 text-neutral-700 dark:text-neutral-300 border border-neutral-200/80 dark:border-neutral-800">MySQL</span>
+            <span class="px-3 py-1 rounded-full text-xs font-medium bg-neutral-100 dark:bg-neutral-900 text-neutral-700 dark:text-neutral-300 border border-neutral-200/80 dark:border-neutral-800">MongoDB</span>
+            <span class="px-3 py-1 rounded-full text-xs font-medium bg-neutral-100 dark:bg-neutral-900 text-neutral-700 dark:text-neutral-300 border border-neutral-200/80 dark:border-neutral-800">SQLite &amp; Oracle SQL</span>
+            <span class="px-3 py-1 rounded-full text-xs font-medium bg-neutral-100 dark:bg-neutral-900 text-neutral-700 dark:text-neutral-300 border border-neutral-200/80 dark:border-neutral-800">Schema Normalization</span>
+            <span class="px-3 py-1 rounded-full text-xs font-medium bg-neutral-100 dark:bg-neutral-900 text-neutral-700 dark:text-neutral-300 border border-neutral-200/80 dark:border-neutral-800">Git &amp; GitHub</span>
+            <span class="px-3 py-1 rounded-full text-xs font-medium bg-neutral-100 dark:bg-neutral-900 text-neutral-700 dark:text-neutral-300 border border-neutral-200/80 dark:border-neutral-800">CI/CD Workflows</span>
+            <span class="px-3 py-1 rounded-full text-xs font-medium bg-neutral-100 dark:bg-neutral-900 text-neutral-700 dark:text-neutral-300 border border-neutral-200/80 dark:border-neutral-800">Render / PaaS</span>
           </div>
         </div>
 
-        <!-- 04: Databases & Data Modeling -->
-        <div class="group bg-white/85 dark:bg-neutral-950/75 hover:bg-neutral-50/90 dark:hover:bg-neutral-900/70 backdrop-blur-sm p-6 sm:p-7 transition-colors duration-200 flex flex-col justify-between gap-5">
-          <div class="space-y-2">
-            <div class="flex items-center justify-between">
-              <div class="flex items-center gap-2.5">
-                <i data-lucide="database" class="w-4 h-4 text-neutral-400 dark:text-neutral-500 group-hover:text-brand-500 dark:group-hover:text-brand-400 transition-colors"></i>
-                <h4 class="font-semibold text-sm text-neutral-900 dark:text-white">Databases &amp; Data Modeling</h4>
-              </div>
-              <span class="text-[11px] font-mono text-neutral-400 dark:text-neutral-600">04</span>
+        <!-- QA 01 -->
+        <div data-discipline="qa" class="skill-row py-6 px-2 sm:px-4 grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-8 items-start hover:bg-neutral-100/40 dark:hover:bg-neutral-900/30 transition-colors">
+          <div class="lg:col-span-4 space-y-1">
+            <div class="flex items-center gap-2">
+              <span class="text-[10px] font-mono font-semibold uppercase tracking-wider px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-600 dark:text-emerald-400">QA &middot; 01</span>
+              <h4 class="text-sm font-bold text-neutral-900 dark:text-white">Manual Testing &amp; Test Analysis</h4>
             </div>
-            <p class="text-xs text-neutral-500 dark:text-neutral-400 leading-relaxed">
-              Normalized relational schemas, ACID transactions, indexing, and document stores.
-            </p>
+            <p class="text-xs text-neutral-500 dark:text-neutral-400">Requirement decomposition, structured test case authoring, and functional QA.</p>
           </div>
-          <div class="flex flex-wrap gap-2">
-            <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md text-xs font-medium bg-brand-500/[0.07] dark:bg-brand-500/10 text-neutral-900 dark:text-neutral-100 border border-brand-500/25">
-              <span class="w-1.5 h-1.5 rounded-full bg-brand-500"></span>PostgreSQL
-            </span>
-            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-neutral-100/80 dark:bg-neutral-900 text-neutral-700 dark:text-neutral-300 border border-neutral-200/80 dark:border-neutral-800">MySQL</span>
-            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-neutral-100/80 dark:bg-neutral-900 text-neutral-700 dark:text-neutral-300 border border-neutral-200/80 dark:border-neutral-800">MongoDB</span>
-            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-neutral-100/80 dark:bg-neutral-900 text-neutral-700 dark:text-neutral-300 border border-neutral-200/80 dark:border-neutral-800">SQLite</span>
-            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-neutral-100/80 dark:bg-neutral-900 text-neutral-700 dark:text-neutral-300 border border-neutral-200/80 dark:border-neutral-800">Oracle SQL</span>
-            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-neutral-100/80 dark:bg-neutral-900 text-neutral-700 dark:text-neutral-300 border border-neutral-200/80 dark:border-neutral-800">Schema Normalization</span>
+          <div class="lg:col-span-8 flex flex-wrap gap-2">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/25">Manual Testing</span>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/25">Test Case Writing</span>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/25">Test Analysis</span>
+            <span class="px-3 py-1 rounded-full text-xs font-medium bg-neutral-100 dark:bg-neutral-900 text-neutral-700 dark:text-neutral-300 border border-neutral-200/80 dark:border-neutral-800">Exploratory Testing</span>
+            <span class="px-3 py-1 rounded-full text-xs font-medium bg-neutral-100 dark:bg-neutral-900 text-neutral-700 dark:text-neutral-300 border border-neutral-200/80 dark:border-neutral-800">Regression &amp; Smoke Testing</span>
+            <span class="px-3 py-1 rounded-full text-xs font-medium bg-neutral-100 dark:bg-neutral-900 text-neutral-700 dark:text-neutral-300 border border-neutral-200/80 dark:border-neutral-800">Boundary Value Analysis</span>
+            <span class="px-3 py-1 rounded-full text-xs font-medium bg-neutral-100 dark:bg-neutral-900 text-neutral-700 dark:text-neutral-300 border border-neutral-200/80 dark:border-neutral-800">Equivalence Partitioning</span>
           </div>
         </div>
 
-        <!-- 05: Tooling, Testing & Deployment -->
-        <div class="group bg-white/85 dark:bg-neutral-950/75 hover:bg-neutral-50/90 dark:hover:bg-neutral-900/70 backdrop-blur-sm p-6 sm:p-7 transition-colors duration-200 flex flex-col justify-between gap-5">
-          <div class="space-y-2">
-            <div class="flex items-center justify-between">
-              <div class="flex items-center gap-2.5">
-                <i data-lucide="wrench" class="w-4 h-4 text-neutral-400 dark:text-neutral-500 group-hover:text-brand-500 dark:group-hover:text-brand-400 transition-colors"></i>
-                <h4 class="font-semibold text-sm text-neutral-900 dark:text-white">Tooling, Testing &amp; Deployment</h4>
-              </div>
-              <span class="text-[11px] font-mono text-neutral-400 dark:text-neutral-600">05</span>
+        <!-- QA 02 -->
+        <div data-discipline="qa" class="skill-row py-6 px-2 sm:px-4 grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-8 items-start hover:bg-neutral-100/40 dark:hover:bg-neutral-900/30 transition-colors">
+          <div class="lg:col-span-4 space-y-1">
+            <div class="flex items-center gap-2">
+              <span class="text-[10px] font-mono font-semibold uppercase tracking-wider px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-600 dark:text-emerald-400">QA &middot; 02</span>
+              <h4 class="text-sm font-bold text-neutral-900 dark:text-white">Defect Lifecycle &amp; Test Reporting</h4>
             </div>
-            <p class="text-xs text-neutral-500 dark:text-neutral-400 leading-relaxed">
-              Version control, automated test suites, concurrency checks, and PaaS hosting.
-            </p>
+            <p class="text-xs text-neutral-500 dark:text-neutral-400">Reproducible bug triage, severity classification, and release sign-off metrics.</p>
           </div>
-          <div class="flex flex-wrap gap-2">
-            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-neutral-100/80 dark:bg-neutral-900 text-neutral-700 dark:text-neutral-300 border border-neutral-200/80 dark:border-neutral-800">Git &amp; GitHub</span>
-            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-neutral-100/80 dark:bg-neutral-900 text-neutral-700 dark:text-neutral-300 border border-neutral-200/80 dark:border-neutral-800">Unit &amp; Concurrency Testing</span>
-            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-neutral-100/80 dark:bg-neutral-900 text-neutral-700 dark:text-neutral-300 border border-neutral-200/80 dark:border-neutral-800">Render / PaaS</span>
-            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-neutral-100/80 dark:bg-neutral-900 text-neutral-700 dark:text-neutral-300 border border-neutral-200/80 dark:border-neutral-800">CI/CD Workflows</span>
-            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-neutral-100/80 dark:bg-neutral-900 text-neutral-700 dark:text-neutral-300 border border-neutral-200/80 dark:border-neutral-800">VS Code</span>
+          <div class="lg:col-span-8 flex flex-wrap gap-2">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/25">Bug Identification &amp; Reporting</span>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/25">Test Reporting</span>
+            <span class="px-3 py-1 rounded-full text-xs font-medium bg-neutral-100 dark:bg-neutral-900 text-neutral-700 dark:text-neutral-300 border border-neutral-200/80 dark:border-neutral-800">Defect Triage &amp; Tracking</span>
+            <span class="px-3 py-1 rounded-full text-xs font-medium bg-neutral-100 dark:bg-neutral-900 text-neutral-700 dark:text-neutral-300 border border-neutral-200/80 dark:border-neutral-800">Severity &amp; Priority Classification</span>
+            <span class="px-3 py-1 rounded-full text-xs font-medium bg-neutral-100 dark:bg-neutral-900 text-neutral-700 dark:text-neutral-300 border border-neutral-200/80 dark:border-neutral-800">Root-Cause Reproduction</span>
+            <span class="px-3 py-1 rounded-full text-xs font-medium bg-neutral-100 dark:bg-neutral-900 text-neutral-700 dark:text-neutral-300 border border-neutral-200/80 dark:border-neutral-800">Requirement Traceability</span>
           </div>
         </div>
 
-        <!-- 06: Engineering Practices -->
-        <div class="group bg-white/85 dark:bg-neutral-950/75 hover:bg-neutral-50/90 dark:hover:bg-neutral-900/70 backdrop-blur-sm p-6 sm:p-7 transition-colors duration-200 flex flex-col justify-between gap-5">
-          <div class="space-y-2">
-            <div class="flex items-center justify-between">
-              <div class="flex items-center gap-2.5">
-                <i data-lucide="briefcase" class="w-4 h-4 text-neutral-400 dark:text-neutral-500 group-hover:text-brand-500 dark:group-hover:text-brand-400 transition-colors"></i>
-                <h4 class="font-semibold text-sm text-neutral-900 dark:text-white">Engineering Practices</h4>
-              </div>
-              <span class="text-[11px] font-mono text-neutral-400 dark:text-neutral-600">06</span>
+        <!-- QA 03 -->
+        <div data-discipline="qa" class="skill-row py-6 px-2 sm:px-4 grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-8 items-start hover:bg-neutral-100/40 dark:hover:bg-neutral-900/30 transition-colors">
+          <div class="lg:col-span-4 space-y-1">
+            <div class="flex items-center gap-2">
+              <span class="text-[10px] font-mono font-semibold uppercase tracking-wider px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-600 dark:text-emerald-400">QA &middot; 03</span>
+              <h4 class="text-sm font-bold text-neutral-900 dark:text-white">Technical, API &amp; Automated QA</h4>
             </div>
-            <p class="text-xs text-neutral-500 dark:text-neutral-400 leading-relaxed">
-              Structured debugging, maintainable codebases, and client-aligned delivery.
-            </p>
+            <p class="text-xs text-neutral-500 dark:text-neutral-400">Code-level test coverage, API payload checks, concurrency guards, and UI QA.</p>
           </div>
-          <div class="flex flex-wrap gap-2">
-            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-neutral-100/80 dark:bg-neutral-900 text-neutral-700 dark:text-neutral-300 border border-neutral-200/80 dark:border-neutral-800">Analytical Debugging</span>
-            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-neutral-100/80 dark:bg-neutral-900 text-neutral-700 dark:text-neutral-300 border border-neutral-200/80 dark:border-neutral-800">Peer Code Reviews</span>
-            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-neutral-100/80 dark:bg-neutral-900 text-neutral-700 dark:text-neutral-300 border border-neutral-200/80 dark:border-neutral-800">Client Requirements</span>
-            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-neutral-100/80 dark:bg-neutral-900 text-neutral-700 dark:text-neutral-300 border border-neutral-200/80 dark:border-neutral-800">Agile Delivery</span>
-            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-neutral-100/80 dark:bg-neutral-900 text-neutral-700 dark:text-neutral-300 border border-neutral-200/80 dark:border-neutral-800">Technical Documentation</span>
+          <div class="lg:col-span-8 flex flex-wrap gap-2">
+            <span class="px-3 py-1 rounded-full text-xs font-medium bg-neutral-100 dark:bg-neutral-900 text-neutral-700 dark:text-neutral-300 border border-neutral-200/80 dark:border-neutral-800">Unit &amp; Integration Testing</span>
+            <span class="px-3 py-1 rounded-full text-xs font-medium bg-neutral-100 dark:bg-neutral-900 text-neutral-700 dark:text-neutral-300 border border-neutral-200/80 dark:border-neutral-800">API Endpoint Validation</span>
+            <span class="px-3 py-1 rounded-full text-xs font-medium bg-neutral-100 dark:bg-neutral-900 text-neutral-700 dark:text-neutral-300 border border-neutral-200/80 dark:border-neutral-800">Concurrency &amp; Edge-Case Testing</span>
+            <span class="px-3 py-1 rounded-full text-xs font-medium bg-neutral-100 dark:bg-neutral-900 text-neutral-700 dark:text-neutral-300 border border-neutral-200/80 dark:border-neutral-800">Cross-Browser &amp; Responsive QA</span>
+            <span class="px-3 py-1 rounded-full text-xs font-medium bg-neutral-100 dark:bg-neutral-900 text-neutral-700 dark:text-neutral-300 border border-neutral-200/80 dark:border-neutral-800">Acceptance Criteria Verification</span>
           </div>
         </div>
 
@@ -1715,21 +1706,41 @@
       }
     }
 
-    // Project Filtering Logic
-    function filterProjects(type) {
-      const buttons = document.querySelectorAll('.project-filter');
-      buttons.forEach(btn => {
-        if (btn.getAttribute('data-filter') === type) {
-          btn.classList.add('bg-white', 'dark:bg-neutral-800', 'text-neutral-900', 'dark:text-white', 'shadow-sm', 'font-bold');
-          btn.classList.remove('text-neutral-600', 'dark:text-neutral-400');
-        } else {
-          btn.classList.remove('bg-white', 'dark:bg-neutral-800', 'text-neutral-900', 'dark:text-white', 'shadow-sm', 'font-bold');
-          btn.classList.add('text-neutral-600', 'dark:text-neutral-400');
-        }
+    // Shared Segmented Filter Button State Helper
+    function setSegmentedFilterState(selector, activeType) {
+      document.querySelectorAll(selector).forEach(btn => {
+        const isActive = btn.getAttribute('data-filter') === activeType;
+        btn.classList.toggle('bg-white', isActive);
+        btn.classList.toggle('dark:bg-neutral-800', isActive);
+        btn.classList.toggle('text-neutral-900', isActive);
+        btn.classList.toggle('dark:text-white', isActive);
+        btn.classList.toggle('shadow-sm', isActive);
+        btn.classList.toggle('font-bold', isActive);
+        btn.classList.toggle('text-neutral-600', !isActive);
+        btn.classList.toggle('dark:text-neutral-400', !isActive);
+      });
+    }
+
+    // Skills Discipline Filtering Logic (All / Development / Testing & QA)
+    function filterSkills(discipline) {
+      setSegmentedFilterState('.skill-filter', discipline);
+
+      document.querySelectorAll('.skill-pillar').forEach(pillar => {
+        const match = discipline === 'all' || pillar.getAttribute('data-track') === discipline;
+        pillar.classList.toggle('opacity-40', !match);
       });
 
-      const cards = document.querySelectorAll('.project-card');
-      cards.forEach(card => {
+      document.querySelectorAll('.skill-row').forEach(row => {
+        const match = discipline === 'all' || row.getAttribute('data-discipline') === discipline;
+        row.classList.toggle('hidden', !match);
+      });
+    }
+
+    // Project Filtering Logic
+    function filterProjects(type) {
+      setSegmentedFilterState('.project-filter', type);
+
+      document.querySelectorAll('.project-card').forEach(card => {
         const cat = card.getAttribute('data-category');
         if (type === 'all' || cat.includes(type)) {
           card.classList.remove('hidden');
